@@ -7,12 +7,164 @@
 </head>
 <body>
     <header>
-        <h3> man idk algo acá</h3>
+        <section class="audio-tienda">
+           <figure>
+                <figcaption><i>Ahora estás escuchando... Honeybee - Olivia Rodrigo. </i></figcaption>
+                 <audio controls autoplay loop muted>
+                 <source src="audio/honeybee.mp3" type="audio/mpeg"> 
+                 </audio>
+            </figure>
+        </section>
+        <nav class="menu-nav-tienda">
+            <a href="https://x.com/vainhann"> Twitter </a>
+            <a href="mailto:fairyjoselyne@gmail.com"> Correo </a>
+            <a href="https://www.corazondemelon.es/s3/profile/Hanni4am"> CDM </a>
+            <a href="index.html"> Página principal </a>
+        </nav>
+        <section class="logo">
+            <img src="img/logo.png" alt="ícono de una casita, menú.>
+        </section>
     </header>
 
     <main>
-        etc etc 
+        <section class="galeria">
+            <h2 class="título"> Tienda de crochet </h2>
+            <p class="galeria">
+                Hace ya casi 2 años empecé a hacer crochet. Finalmente soy lo 
+                suficientemente versátil para hacer de todo, por lo que abro la galería con
+                mis obras en crochet favoritas !!
+            </p>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+
+            <figure>
+                <img src="poto.jpg" alt="espacio"> 
+                <figcaption> </figcaption>
+            </figure>
+        </section>
+
+        <section type="pedidos">
+            <h2 class="titulo-pedido">Hacer un pedido</h2>           
+            <h3 class="aclaraciones"><strong>Aclaraciones:</strong></h3>
+            <ul class="aclaraciones">
+                <li> Hacer pedidos con <b>ANTICIPO, TIEMPO.</b> 
+                El crochet lleva tiempo, y entre la entrega también. 
+                No puedo hacer cosas de un día para otro, respetemos el tiempo de todos omm. 
+                </li>
+                <li> Por ahora sólo hago entregas en ZONA OESTE y en puntos de encuentro.</li>
+                <li> Primero se abona una seña para empezar a hacer el bicho, 
+                     los precios dependen del tipo de pedido. 
+                </li>
+                <li> Las fotos de referencia siempre son más que bienvenidas.</li>
+                <li> Siempre habrá un ida y vuelta para asegurar de que el resultado sea lo mejor posible, 
+                     los mensajes para chequear como va el crochet son más que bienvenidos. 
+                </li>
+                <li> Para hacer múltiples pedidos, rellenar el formulario una vez por cada pedido.
+                    (Ejemplo: Si son 2 muñecos distintos, rellenas el formulario una vez por cada muñeco)
+                </li>
+            </ul>
+
+            <h3 class="formulario"> Formulario </h3>
+            <form action="pedido" method="get">
+                <label for="nombre"> Tu nombre: </label>
+                <input type="text" name="nombre" id="nombre"> 
+
+                <label for="numero"> Tu número: </label>
+                <input type="tel" name="numero" name="numero" id="numero">
+
+                <label for="detalles"> ¿Qué tipo de pedido querés hacer? Elegí el más cercano a tu idea. </label>
+                <select id="detalles" name="detalles">
+                    <option value="amigurumi"> Amigurumi </option>
+                    <option value="manta"> Manta </option>
+                    <option value="bolso"> Bolso/Néceser </option>
+                    <option value="ropa"> Ropa (tops, cárdigans, etc) </option>
+                    <option value="decoracion"> Decoración </option>
+                    <option value="otro"> Otro tipo. </option>
+                </select>
+                
+                <fieldset> 
+                    <legend> Otros detalles sobre el trabajo. (tamaño, lana, etc)</legend>
+
+                    <input type="checkbox" name="detalle" value="hilo" id="hilo">
+                    <label for="hilo"> Hilo </label>
+
+                    <input type="checkbox" name="detalle" value="chenille" id="chenille">
+                    <label for="chenille"> Chenille </label>
+
+                    <input type="checkbox" name="detalle" value="acrílico" id="acrílico">
+                    <label for="acrílico"> Acrílico </label>
+
+                    <input type="checkbox" name="detalle" value="lana" id="lana ">
+                    <label for="lana "> Lana (algodón, oveja, etc) </label>
+
+                    <input type="checkbox" name="detalle" value="grande" id="grande">
+                    <label for="grande"> Tamaño grande (más de 30cm) </label>
+                    <input type="checkbox" name="detalle" value="mediano" id="mediano">
+                    <label for="mediano"> Tamaño mediano (10cm-30cm) </label>
+
+                    <input type="checkbox" name="detalle" value="pequeño" id="pequeño">
+                    <label for="pequeño"> Tamaño pequeño (Hasta 10cm) </label>
+
+                    <input type="checkbox" name="detalle" value="relleno" id="relleno">
+                    <label for="relleno"> Tejido con peso (o sea, relleno que pesa) </label>
+                </fieldset> 
+
+                <label for="fecha-entrega"> Fecha para cuando lo necesitas: </label>
+                <input type="date" name="fecha-entrega" value="fecha-entrega" id="fecha-entrega">
+                
+                <label for="comentarios">Descripción detallada sobre el pedido.</label>
+                <textarea id="comentarios" name="comentarios" rows="10" cols="40" placeholder="Escribí acá..."></textarea>
+            </form>
+
+            <h3> Leeré tu pedido apenas pueda y te contactaré para discutir los detalles y concretar el pedido. Muchas gracias por tu paciencia !! </h3>
+        </section>
     </main>
-    
+
+    <footer class="tienda">
+        <ul>
+            <li>Por favor leer todo atentamente antes de hacer un pedido.</li>
+            <li>Si lo mandaste con algún error, espera a que te contacte y lo corregis cuando discutimos el proyecto. </li>
+            <li>Gracias por pasarte y confiar en mis servicios, cualquier sugerencia, pregunta, propuesta es bienvenida en el correo.</li>
+        </ul>
+        <a href="mailto:fairyjoselyne@gmail.com"> Correo </a>
+    </footer>
 </body>
 </html>
